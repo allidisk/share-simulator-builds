@@ -3,11 +3,11 @@
 Playable Windows builds of **Share Simulator**, a first-person party game
 for 2-6 friends round a coffee table. Rated M: it shows smoking openly.
 
-## Latest: 0.9.1
+## Latest: 0.9.2
 
-**[Download ShareSimulator_v0.9.1.zip](https://github.com/allidisk/share-simulator-builds/releases/download/v0.9.1/ShareSimulator_v0.9.1.zip)**
+**[Download ShareSimulator_v0.9.2.zip](https://github.com/allidisk/share-simulator-builds/releases/download/v0.9.2/ShareSimulator_v0.9.2.zip)**
 
-The game now updates itself: it checks here when it starts and offers RESTART AND UPDATE. Also: the match structure (phases, Final Circle, pull-off, cracked rig, stash bonus).
+The game now updates itself: it checks here when it starts and offers RESTART AND UPDATE (sturdier file swap than 0.9.1). Also: the match structure (phases, Final Circle, pull-off, cracked rig, stash bonus).
 
 ## How to play
 
