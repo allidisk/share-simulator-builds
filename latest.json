@@ -1,0 +1,7 @@
+{
+    "version":  "0.9.1",
+    "url":  "https://github.com/allidisk/share-simulator-builds/releases/download/v0.9.1/ShareSimulator_v0.9.1.zip",
+    "sha256":  "f6b11ae73a2f32766adb0f5c099105add8f9f456602bfd2247626872af2dc1b7",
+    "size":  39909253,
+    "notes":  "The game now updates itself: it checks here when it starts and offers RESTART AND UPDATE. Also: the match structure (phases, Final Circle, pull-off, cracked rig, stash bonus)."
+}
