@@ -1,7 +1,7 @@
 {
-    "version":  "0.9.3",
-    "url":  "https://github.com/allidisk/share-simulator-builds/releases/download/v0.9.3/ShareSimulator_v0.9.3.zip",
-    "sha256":  "a9f459105903a80b98e783f6218369ab46772c58df17da60d888544bfa835465",
-    "size":  39912919,
-    "notes":  "Players on different versions can\u0027t join each other any more: the game tells you who needs to restart to update."
+    "version":  "0.9.4",
+    "url":  "https://github.com/allidisk/share-simulator-builds/releases/download/v0.9.4/ShareSimulator_v0.9.4.zip",
+    "sha256":  "b06b82cbee8b48dbde8e7985549f802df2574cecb77fde0d1f6d2584f324e16e",
+    "size":  39928431,
+    "notes":  "Tips while you wait, and the menu now says what\u0027s new after an update"
 }
