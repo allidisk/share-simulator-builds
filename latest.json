@@ -1,7 +1,7 @@
 {
-    "version":  "0.9.6",
-    "url":  "https://github.com/allidisk/share-simulator-builds/releases/download/v0.9.6/ShareSimulator_v0.9.6.zip",
-    "sha256":  "eb7100115618f0ce71ab546e307eeb8788baf8941e79ac14ad0545966f8ef526",
-    "size":  39944050,
-    "notes":  "The Presented by G-Block Games splash now plays after the logo"
+    "version":  "0.9.7",
+    "url":  "https://github.com/allidisk/share-simulator-builds/releases/download/v0.9.7/ShareSimulator_v0.9.7.zip",
+    "sha256":  "e46048ae3c61ecb7632f97d10226495da1133c6ecc4dce4bd88c7df3af4ae153",
+    "size":  39963441,
+    "notes":  "The rare Peppercorn, food and water that sober you up, and Wi-Fi play without Steam"
 }

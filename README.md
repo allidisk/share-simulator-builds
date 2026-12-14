@@ -3,11 +3,11 @@
 Playable Windows builds of **Share Simulator**, a first-person party game
 for 2-6 friends round a coffee table. Rated M: it shows smoking openly.
 
-## Latest: 0.9.6
+## Latest: 0.9.7
 
-**[Download ShareSimulator_v0.9.6.zip](https://github.com/allidisk/share-simulator-builds/releases/download/v0.9.6/ShareSimulator_v0.9.6.zip)**
+**[Download ShareSimulator_v0.9.7.zip](https://github.com/allidisk/share-simulator-builds/releases/download/v0.9.7/ShareSimulator_v0.9.7.zip)**
 
-The Presented by G-Block Games splash now plays after the logo
+The rare Peppercorn, food and water that sober you up, and Wi-Fi play without Steam
 
 ## How to play
 
